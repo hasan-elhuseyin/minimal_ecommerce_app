@@ -1,6 +1,6 @@
 # Minimal E-Commerce App
 
-A clean Flutter student project that fetches products from the DummyJSON products API and displays them in a simple shopping interface.
+A clean Flutter project that fetches products from the DummyJSON products API and displays them in a simple shopping interface.
 
 ## Features
 
